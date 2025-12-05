@@ -344,7 +344,7 @@ export default function Portfolio() {
                 </div>
 
                 <p className="text-gray-600 dark:text-gray-400 italic mb-6">
-                  "{testimonial.text}"
+                  {testimonial.text}
                 </p>
 
                 <div className="flex items-center">

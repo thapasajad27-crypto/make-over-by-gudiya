@@ -370,7 +370,8 @@ export default function Home() {
               What Our <span className="text-pink-500">Clients</span> Say
             </h2>
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-              Don't just take our word for it - hear from our satisfied clients
+              Don&apos;t just take our word for it - hear from our satisfied
+              clients
             </p>
           </motion.div>
 
@@ -394,7 +395,7 @@ export default function Home() {
                 </div>
 
                 <p className="text-gray-600 dark:text-gray-400 italic mb-6">
-                  "{testimonial.text}"
+                  {testimonial.text}
                 </p>
 
                 <div className="flex items-center">

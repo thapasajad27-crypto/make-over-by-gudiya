@@ -173,6 +173,11 @@ export default function Services() {
     },
   };
 
+  const combinedVariants = {
+    ...itemVariants,
+    ...cardHoverVariants,
+  };
+
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
@@ -309,9 +314,8 @@ export default function Services() {
             {services.map((service, index) => (
               <motion.div
                 key={index}
-                variants={itemVariants}
                 whileHover="hover"
-                variants={cardHoverVariants}
+                variants={combinedVariants}
                 className={`bg-white dark:bg-gray-900 rounded-2xl overflow-hidden border ${
                   service.popular
                     ? "border-pink-500 shadow-xl shadow-pink-500/10 relative"
@@ -445,7 +449,7 @@ export default function Services() {
                   ))}
                 </div>
                 <p className="text-gray-600 dark:text-gray-400 italic mb-6">
-                  "{testimonial.text}"
+                  {testimonial.text}
                 </p>
                 <div className="flex items-center">
                   <div className="relative w-10 h-10 rounded-full overflow-hidden mr-3">
