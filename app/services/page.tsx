@@ -1,7 +1,7 @@
 // app/services/page.tsx
 "use client";
 
-import { motion } from "framer-motion";
+import { easeOut, motion } from "framer-motion";
 import Image from "next/image";
 import { FiCheckCircle, FiClock, FiStar, FiAward } from "react-icons/fi";
 
@@ -157,7 +157,7 @@ export default function Services() {
       opacity: 1,
       transition: {
         duration: 0.5,
-        ease: "easeOut",
+        ease: easeOut,
       },
     },
   };
@@ -168,7 +168,7 @@ export default function Services() {
       scale: 1.02,
       transition: {
         duration: 0.3,
-        ease: "easeOut",
+        ease: easeOut,
       },
     },
   };

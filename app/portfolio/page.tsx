@@ -1,7 +1,7 @@
 // app/portfolio/page.tsx
 "use client";
 
-import { motion } from "framer-motion";
+import { easeOut, motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
 import {
@@ -151,7 +151,7 @@ export default function Portfolio() {
       opacity: 1,
       transition: {
         duration: 0.5,
-        ease: "easeOut",
+        ease: easeOut,
       },
     },
   };
